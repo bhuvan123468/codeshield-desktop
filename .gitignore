@@ -1,0 +1,10 @@
+*.log
+.env*
+.idea/
+.vscode/
+*.class
+node_modules/
+dist/
+.engine-runtime/
+.*-smoke-*/
+.*backup*/

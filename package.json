@@ -1,0 +1,29 @@
+{
+  "name": "codeshield-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone CodeShield Java IDE",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "check": "node --check electron/main.cjs && node --check electron/preload.cjs && node --check electron/services.cjs && node --check electron/workspace.cjs && node --check src/main.js && node --check electron/java-completion.cjs && node --check src/java-completion.js && node --check src/workbench-controls.js && node --check src/editor-groups.js && node --check src/file-icons.js && node --check electron/engine-client.cjs && node --check electron/engine.cjs && node --check src/security-workspace.js && node --check electron/java-identity.cjs",
+    "build": "vite build",
+    "start": "electron .",
+    "setup:electron": "node node_modules/electron/install.js",
+    "test:engine": "node --test tests/engine-client.test.cjs tests/java-identity.test.cjs",
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "4.2.1",
+    "electron": "42.11.14",
+    "vite": "7.3.7"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "0.11.0",
+    "@xterm/xterm": "6.0.0",
+    "monaco-editor": "0.52.2",
+    "node-pty": "1.1.0",
+    "prettier": "3.9.10",
+    "prettier-plugin-java": "2.11.0"
+  }
+}
